@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect" />
+  <link as="style" href="https://fonts.googleapis.com/css2?display=swap&family=Noto+Sans:wght@400;500;700;900&family=Space+Grotesk:wght@400;500;700" onload="this.rel='stylesheet'" rel="stylesheet" />
+  <title>Projetos - Gabriel Lima</title>
+  <link rel="icon" type="image/png" href="GL2.png" />
+  <link href="data:image/x-icon;base64," rel="icon" type="image/x-icon" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <style type="text/tailwindcss">
+    :root {
+      --primary-color: #cf1ac2;
+      --secondary-color: #0599e2;
+      --background-color: #120e1a;
+      --card-background-color: #1a1423;
+      --border-color: #2c213a;
+      --text-primary: #ffffff;
+      --text-secondary: #a09cb0;
+    }
+    body {
+      font-family: 'Space Grotesk', 'Noto Sans', sans-serif;
+      background-color: var(--background-color);
+      color: var(--text-primary);
+    }
+    .glow-effect {
+      box-shadow: 0 0 5px var(--secondary-color), 0 0 10px var(--secondary-color), 0 0 15px var(--primary-color);
+    }
+    /* Efeito de blur e texto nos cards de produtos em andamento */
+.card-disabled {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-disabled::before {
+  content: "Produto em andamento ⏳";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(6px);
+  background-color: rgba(18, 14, 26, 0.6);
+  color: #fff;
+  font-size: 1.25rem;
+  font-weight: 600;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  text-align: center;
+}
+
+.card-disabled:hover::before {
+  opacity: 1;
+}
+
+  </style>
+</head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<body class="bg-[var(--background-color)]">
+  <div class="relative flex size-full min-h-screen flex-col overflow-x-hidden">
+    <!-- HEADER -->
+    <header class="sticky top-0 z-50 flex items-center justify-center whitespace-nowrap border-b border-solid border-[var(--border-color)] bg-[var(--background-color)]/80 px-4 py-4 backdrop-blur-md sm:px-10">
+      <nav class="hidden items-center gap-9 md:flex">
+        <a class="text-base font-medium leading-normal text-[var(--text-secondary)] transition-colors hover:text-white" href="index.html">Home</a>
+        <a class="text-base font-medium leading-normal text-[var(--text-secondary)] transition-colors hover:text-white" href="sobre.html">Sobre Mim</a>
+        <a class="relative text-base font-medium leading-normal text-white" href="projetos.html">
+          Projetos
+          <span class="absolute -bottom-2 left-0 h-0.5 w-full bg-[var(--primary-color)] glow-effect"></span>
+        </a>
+      </nav>
+      <div class="flex items-center gap-2 md:hidden">
+        <button>
+          <svg class="h-6 w-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M4 6h16M4 12h16m-7 6h7" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- CONTEÚDO -->
+    <main class="flex flex-1 flex-col items-center px-4 py-8 sm:px-10 md:px-20 lg:px-40">
+      <div class="w-full max-w-7xl">
+
+        <!-- MELHOR PROJETO -->
+        <div class="mb-8 flex items-center justify-between p-4">
+          <h1 class="text-4xl font-bold tracking-tight text-white md:text-5xl">Meu melhor produto</h1>
+          <div class="h-1 flex-1 bg-gradient-to-r from-[var(--primary-color)] via-[var(--secondary-color)] to-transparent ml-6"></div>
+        </div>
+
+        <a href="projeto01.html" class="group mb-12 flex transform flex-col gap-6 rounded-xl border border-[var(--border-color)] bg-[var(--card-background-color)] p-6 transition-all duration-300 hover:-translate-y-2 hover:border-[var(--primary-color)] hover:shadow-2xl hover:shadow-[var(--primary-color)]/30 lg:flex-row">
+          <div class="aspect-video w-full overflow-hidden rounded-lg lg:w-1/2">
+            <div class="h-full w-full bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" 
+                 style='background-image: url("sereneimg1.jpg");'></div>
+          </div>
+          <div class="flex flex-col justify-center lg:w-1/2">
+            <h2 class="text-2xl font-bold text-white md:text-3xl">Serene AI.</h2>
+            <p class="mt-4 text-base font-normal leading-relaxed text-[var(--text-secondary)]">
+             O aplicativo para auxiliar na ansiedade cotidiana e em momentos de crises de ansiedade. Integrado com IA para que ela auxilie nestes momentos sensíveis. Modo 'ZZZ', botão de emergência, entre outros recursos. O protótipo foi desenvolvido 100% com base científica.
+            </p>
+            <div class="mt-6 flex flex-wrap gap-2">
+              <span class="rounded-full bg-white/10 px-3 py-1 text-sm text-white">Figma</span>
+              <span class="rounded-full bg-white/10 px-3 py-1 text-sm text-white">Personas</span>
+              <span class="rounded-full bg-white/10 px-3 py-1 text-sm text-white">Design System</span>
+              <span class="rounded-full bg-white/10 px-3 py-1 text-sm text-white">User Flow</span>
+              <span class="rounded-full bg-white/10 px-3 py-1 text-sm text-white">Wireframe</span>
+              <span class="rounded-full bg-white/10 px-3 py-1 text-sm text-white">Testes</span>
+              
+            </div>
+          </div>
+        </a>
+
+      </div>
+
+      <!-- PESQUISAS -->
+      <div class="mb-12 w-full max-w-7xl">
+        <div class="mb-8 flex items-center justify-between p-4">
+          <h1 class="text-4xl font-bold tracking-tight text-white md:text-5xl">Pesquisas</h1>
+          <div class="h-1 flex-1 bg-gradient-to-r from-[var(--secondary-color)] via-[var(--primary-color)] to-transparent ml-6"></div>
+        </div>
+
+        <div class="grid grid-cols-1 gap-8 md:grid-cols-2">
+          <!-- Pesquisa 1 -->
+          <a href="pesquisa01.html" class="group block transform rounded-xl border border-[var(--border-color)] bg-[var(--card-background-color)] p-5 transition-all duration-300 hover:-translate-y-2 hover:border-[var(--primary-color)] hover:shadow-2xl hover:shadow-[var(--primary-color)]/20">
+            <div class="aspect-video w-full overflow-hidden rounded-lg">
+              <div class="h-full w-full bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" 
+                   style='background-image: url("bookimg1.png");'></div>
+            </div>
+            <div class="mt-4">
+              <h3 class="text-xl font-bold text-white">O grande problema em PENSAR DEMAIS!</h3>
+              <p class="mt-2 text-base font-normal leading-relaxed text-[var(--text-secondary)]">
+                Uma pesquisa sobre como melhorar a retenção na sua landing page, levando em consideração diversos fatores do design e conceitos do livro "Não me faça pensar demais".
+              </p>
+            </div>
+          </a>
+
+          <!-- Pesquisa 2 -->
+          <a href="pesquisa02.html" class="group block transform rounded-xl border border-[var(--border-color)] bg-[var(--card-background-color)] p-5 transition-all duration-300 hover:-translate-y-2 hover:border-[var(--secondary-color)] hover:shadow-2xl hover:shadow-[var(--secondary-color)]/20">
+            <div class="aspect-video w-full overflow-hidden rounded-lg">
+              <div class="h-full w-full bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" 
+                   style='background-image: url("tablexciencia.png");'></div>
+            </div>
+            <div class="mt-4">
+              <h3 class="text-xl font-bold text-white">Tables X Ciência</h3>
+              <p class="mt-2 text-base font-normal leading-relaxed text-[var(--text-secondary)]">
+                Uma pesquisa para a criação de uma "tabela universal" utilizando vários conceitos do design e aplicando de fato a ciência da percepção.
+              </p>
+            </div>
+          </a>
+        </div>
+      </div>
+
+<!-- PRODUTOS EM ANDAMENTO -->
+<div class="w-full max-w-7xl">
+  <div class="mb-8 flex items-center justify-between p-4">
+    <h1 class="text-4xl font-bold tracking-tight text-white md:text-5xl">
+      Produtos em andamento
+    </h1>
+    <div class="h-1 flex-1 bg-gradient-to-r from-[var(--primary-color)] via-[var(--secondary-color)] to-transparent ml-6"></div>
+  </div>
+
+  <div class="grid grid-cols-1 gap-8 md:grid-cols-2">
+    <!-- Produto 1 -->
+    <div
+      class="group relative block transform rounded-xl border border-[var(--border-color)] bg-[var(--card-background-color)] p-5 transition-all duration-300 hover:-translate-y-2 hover:border-[var(--primary-color)] hover:shadow-2xl hover:shadow-[var(--primary-color)]/20 overflow-hidden"
+    >
+      <div class="aspect-video w-full overflow-hidden rounded-lg relative">
+        <div
+          class="h-full w-full bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105 group-hover:blur-sm"
+          style='background-image: url("unionlogo.png");'
+        ></div>
+        <div
+          class="absolute inset-0 flex items-center justify-center text-white text-lg font-semibold opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/40 backdrop-blur-sm rounded-lg"
+        >
+          Produto em andamento 🛠️
+        </div>
+      </div>
+      <div class="mt-4">
+        <h3 class="text-xl font-bold text-white">
+          UniOn
+        </h3>
+        <p
+          class="mt-2 text-base font-normal leading-relaxed text-[var(--text-secondary)]"
+        >
+          Uma plataforma que conecta os alunos, mantendo o foco no aprendizado, mas tornando a experiência mais social e acolhedora.
+        </p>
+      </div>
+    </div>
+
+    <!-- Produto 2 -->
+    <div
+      class="group relative block transform rounded-xl border border-[var(--border-color)] bg-[var(--card-background-color)] p-5 transition-all duration-300 hover:-translate-y-2 hover:border-[var(--secondary-color)] hover:shadow-2xl hover:shadow-[var(--secondary-color)]/20 overflow-hidden"
+    >
+      <div class="aspect-video w-full overflow-hidden rounded-lg relative">
+        <div
+          class="h-full w-full bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105 group-hover:blur-sm"
+          style='background-image: url("novamindlogo.png");'
+        ></div>
+        <div
+          class="absolute inset-0 flex items-center justify-center text-white text-lg font-semibold opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/40 backdrop-blur-sm rounded-lg"
+        >
+          Produto em andamento 🛠️
+        </div>
+      </div>
+      <div class="mt-4">
+        <h3 class="text-xl font-bold text-white">
+          NovaMind
+        </h3>
+        <p
+          class="mt-2 text-base font-normal leading-relaxed text-[var(--text-secondary)]"
+        >
+          Uma plataforma experimental de IA que combina código e criatividade, tipo um “laboratório de mentes digitais”, mas ainda estou amuderecendo a ideia e aberto a novas visões.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+  <!-- BOTÃO FLUTUANTE SOCIAL -->
+<div class="fixed bottom-6 right-6 flex flex-col items-end gap-3 z-50 group">
+  <!-- Botões escondidos -->
+  <div class="flex flex-col items-end gap-2 opacity-0 translate-y-4 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-300 ease-out">
+    <!-- WhatsApp -->
+    <a href="https://wa.me/5531985311903" target="_blank"
+       class="flex items-center gap-2 bg-[#25D366] text-white px-4 py-2 rounded-full shadow-md hover:scale-105 hover:shadow-lg transition-transform duration-300 ease-out">
+       <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16" class="w-5 h-5">
+         <path d="M13.601 2.326A7.932 7.932 0 0 0 8.002 0C3.584 0 .001 3.583.001 8c0 1.414.366 2.795 1.06 4.02L0 16l4.09-1.034A7.96 7.96 0 0 0 8.002 16h.003c4.417 0 7.999-3.584 7.999-8 0-2.134-.833-4.14-2.403-5.674zM8.002 14.53a6.52 6.52 0 0 1-3.316-.898l-.236-.141-2.425.613.646-2.364-.153-.243A6.515 6.515 0 0 1 1.47 8c0-3.597 2.933-6.53 6.532-6.53a6.48 6.48 0 0 1 4.622 1.91A6.496 6.496 0 0 1 14.533 8c0 3.598-2.934 6.53-6.531 6.53zm3.674-4.933c-.2-.1-1.18-.58-1.363-.647-.182-.066-.314-.1-.446.1-.132.2-.514.647-.63.78-.116.132-.232.15-.432.05a5.29 5.29 0 0 1-1.563-.962 5.818 5.818 0 0 1-1.08-1.33c-.116-.2-.012-.308.088-.408.09-.09.2-.232.3-.35.1-.116.132-.2.2-.332.066-.132.034-.25-.017-.35-.05-.1-.446-1.08-.61-1.478-.16-.384-.323-.333-.446-.34-.116-.007-.25-.007-.383-.007-.133 0-.35.05-.533.25-.182.2-.7.683-.7 1.665 0 .982.716 1.93.816 2.062.1.132 1.407 2.147 3.42 3.007.478.207.85.33 1.14.423.478.152.914.13 1.257.08.383-.056 1.18-.48 1.348-.944.166-.465.166-.863.116-.944-.05-.08-.183-.132-.383-.232z"/>
+       </svg>
+       WhatsApp
+    </a>
+
+    <!-- LinkedIn -->
+    <a href="https://www.linkedin.com/in/gabriel-lima-779925165/" target="_blank"
+       class="flex items-center gap-2 bg-[#0077B5] text-white px-4 py-2 rounded-full shadow-md hover:scale-105 hover:shadow-lg transition-transform duration-300 ease-out">
+       <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16" class="w-5 h-5">
+         <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175A1.17 1.17 0 0 1 0 14.854V1.146zM4.943 13.233V6.169H2.542v7.064h2.401zm-1.2-8.05a1.392 1.392 0 1 1 0-2.785 1.392 1.392 0 0 1 0 2.785zM13.458 13.233V9.359c0-2.071-1.104-3.036-2.58-3.036-1.188 0-1.724.655-2.025 1.115v-1h-2.4c.031.656 0 7.795 0 7.795h2.4v-4.354c0-.233.017-.466.085-.633.186-.466.609-.95 1.318-.95.929 0 1.3.717 1.3 1.769v4.168h2.402z"/>
+       </svg>
+       LinkedIn
+    </a>
+  </div>
+
+<!-- Ícone principal (telefone moderno e corrigido) -->
+<div class="bg-[#CF1AC2] text-white p-4 rounded-full shadow-lg cursor-pointer hover:scale-110 transition-transform duration-300 ease-out">
+  <svg xmlns="http://www.w3.org/2000/svg"
+       viewBox="0 0 24 24"
+       fill="none"
+       stroke="currentColor"
+       stroke-width="1.8"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       class="w-6 h-6 mx-auto">
+    <path d="M22 16.92v3a2 2 0 0 1-2.18 2
+             19.79 19.79 0 0 1-8.63-3.07
+             19.5 19.5 0 0 1-8.04-8.04
+             19.79 19.79 0 0 1-3.07-8.63
+             A2 2 0 0 1 2.07 0h3a2 2 0 0 1 2 1.72
+             12.44 12.44 0 0 0 .7 2.81
+             2 2 0 0 1-.45 2.11L6.09 7.91
+             a16 16 0 0 0 10 10l1.27-1.27
+             a2 2 0 0 1 2.11-.45
+             12.44 12.44 0 0 0 2.81.7
+             A2 2 0 0 1 22 16.92z"/>
+  </svg>
+</div>
+
+
+
+
+  
+</div>
+
+</body>
+</html>

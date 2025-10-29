@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect" />
+    <link
+      as="style"
+      href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Space+Grotesk%3Awght%40400%3B500%3B700"
+      onload="this.rel='stylesheet'"
+      rel="stylesheet"
+    />
+    <title>Meu Melhor Projeto - Gabriel Lima</title>
+    <link rel="icon" type="image/png" href="GL2.png" />
+    <link href="data:image/x-icon;base64," rel="icon" type="image/x-icon" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <style type="text/tailwindcss">
+      :root {
+        --primary-color: #cf1ac2;
+        --secondary-color: #0599e2;
+        --background-color: #120e1a;
+        --card-background-color: #1a1423;
+        --border-color: #2c213a;
+        --text-primary: #ffffff;
+        --text-secondary: #a09cb0;
+      }
+
+      body {
+        font-family: "Space Grotesk", "Noto Sans", sans-serif;
+        background-color: var(--background-color);
+        color: var(--text-primary);
+      }
+
+      .glow-effect {
+        box-shadow: 0 0 5px var(--secondary-color),
+          0 0 10px var(--secondary-color), 0 0 15px var(--primary-color);
+      }
+    </style>
+  </head>
+
+
+  <body class="bg-[var(--background-color)]">
+    <div class="relative flex size-full min-h-screen flex-col overflow-x-hidden">
+      <header
+        class="sticky top-0 z-50 flex items-center justify-center whitespace-nowrap border-b border-solid border-[var(--border-color)] bg-[var(--background-color)]/80 px-4 py-4 backdrop-blur-md sm:px-10"
+      >
+        <nav class="hidden items-center gap-9 md:flex">
+          <a
+            class="text-base font-medium leading-normal text-[var(--text-secondary)] transition-colors hover:text-white"
+            href="index.html"
+            >Home</a
+          >
+          <a
+            class="text-base font-medium leading-normal text-[var(--text-secondary)] transition-colors hover:text-white"
+            href="sobre.html"
+            >Sobre Mim</a
+          >
+          <a
+            class="relative text-base font-medium leading-normal text-white"
+            href="projetos.html"
+          >
+            Voltar para projetos
+            <span
+              class="absolute -bottom-2 left-0 h-0.5 w-full bg-[var(--primary-color)] glow-effect"
+            ></span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-2 md:hidden">
+          <button>
+            <svg
+              class="h-6 w-6 text-white"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M4 6h16M4 12h16m-7 6h7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              ></path>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1">
+        <div
+          class="relative h-[60vh] w-full bg-cover bg-center"
+          style='background-image: url("capapesquisa2.png");'
+        >
+          <div
+            class="relative z-10 flex h-full flex-col items-center justify-center text-center text-white"
+          ></div>
+        </div>
+
+        <div class="mx-auto max-w-7xl px-4 py-16 sm:px-10 md:px-20">
+          <!--Tables X Ciência  -->
+          <section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+              Bem vindo ao laboratório
+            </h2>
+            <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              Estava esperando por você, aqui vai mais um daqueles cases que reverberam na minha cabeça por dias até eu decidir que já passou da hora de colocar isso no “papel”, no momento estou desenvolvendo algumas dashboards no trabalho, e nunca vi tantas tables (tabelas) na vida, e em todo momento pensava em criar algum layout “universal”, que com pequenos ajustes serviria para o que precisasse. Sem spoiler, então acompanhe até o final, tenho certeza que vai gostar. 
+            </p>
+          </section>
+
+          <section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+            A ciência necessária
+            </h2>
+            <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              Seria impossível não relacionar a ciência com o nosso problema, pois ele existe na desconexão entre a 
+              estrutura da table e a maneira como seu cérebro processa informações visuais.<br>
+
+A ciência da percepção mostra que nossa capacidade de reter e analisar informações é limitada. Tabelas densas, 
+com muitas colunas e linhas, formatação inconsistente ou falta de destaque visual, exigem um esforço mental grande 
+para serem lidas.<br>
+
+Muitas coisas contribuem nessa carga cognitiva: <br>
+
+<mark>- Sobrecarga de Informação:</mark> Apresentar muitos dados de uma vez em uma única tabela pode esmagar o usuário, tornando 
+difícil identificar padrões ou valores relevantes.<br>
+<mark>- Falta de hierarquia visual:</mark> Sem uma organização clara, o olho não é guiado pelos dados, resultando em uma 
+leitura linear e demorada em vez de uma varredura eficiente.<br>
+<mark>- Formatação inadequada:</mark> O uso excessivo ou inconsistente de cores, bordas e estilos de fonte pode criar ruído visual,
+ distraindo o usuário das informações essenciais.<br>
+<mark>- Alinhamento incorreto:</mark> Uma alinhamento de números e texto dificulta a varredura e a comparação dos dados.
+            </p>
+          </section>
+          
+<section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+           Enxergando o todo 
+            </h2>
+            <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              Enquanto estudava sobre a ciência da percepção, aproveitei pra analisar algumas tables e para exemplificar quando digo que uma table é ruim:
+            </p>
+
+            
+          </section>
+
+          <section class="mb-16">
+            <div
+              class="group w-full overflow-hidden rounded-xl border border-[var(--border-color)] transition-all duration-300 hover:shadow-2xl hover:shadow-[var(--secondary-color)]/20"
+            >
+              <img
+                alt="Imagem conceitual do projeto"
+                class="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                src="table01.png"
+              />
+            </div>
+            <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              Ela é útil ? Acredito que ate certo ponto sim, mas como posso me guiar pelas paginas? como posso encontrar uma data especifica ? Além de várias outras dúvidas que essa table me traz. 
+              
+            </p>
+          </section>
+
+         <section class="mb-16">
+          <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+             Então me lembrei dos princípios de Gestalt, e que aplicar ele de forma correta vai fazer uma grande diferença. Da uma olhada:  <br>
+              
+            </p>
+            <h2 class="mb-4 text-3xl font-normal text-white md:text-3xl">
+              <br>
+            Proximidade:  
+            </h2>
+            
+            <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+               Elementos próximos são percebidos como relacionados. Nas tables ajuda o usuário a ver as conexões bem rápido. 
+            </p>
+            <br>
+            <img
+                alt="Imagem conceitual do projeto"
+                class="h-500 w-500 object-cover transition-transform duration-300 group-hover:scale-105"
+                src="proximidade.png"
+              />
+          </section>
+
+
+          <section class="mb-16">
+            <h2 class="mb-4 text-3xl font-normal text-white md:text-3xl">
+            Similaridade: 
+            </h2>
+            <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              Elementos semelhantes parecem estar no mesmo grupo. O uso consistente de formatação, como cores ou estilos de fonte para categorias de dados semelhantes, reforça o agrupamento visual.
+            </p>
+            <br>
+            <img
+                alt="Imagem conceitual do projeto"
+                class="h-500 w-500 object-cover transition-transform duration-300 group-hover:scale-105"
+                src="similaridade.png"
+              />
+          </section>
+
+          <section class="mb-16">
+            <h2 class="mb-4 text-3xl font-normal text-white md:text-3xl">
+            Semelhança:
+            </h2>
+            <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              Elementos dentro de uma fronteira comum são percebidos como um grupo. Sombreamento de linhas ou bordas sutis podem agrupar as linhas de dados.
+            </p>
+            <br>
+            <img
+                alt="Imagem conceitual do projeto"
+                class="h-500 w-500 object-cover transition-transform duration-300 group-hover:scale-105"
+                src="semelhança.png"
+              />
+          </section>
+
+<section class="mb-16">
+            <h2 class="mb-4 text-3xl font-normal text-white md:text-3xl">
+            Continuidade:
+            </h2>
+            <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              O olho tende a seguir o caminho mais suave. O alinhamento consistente e a organização lógica das colunas facilitam a varredura visual.
+            </p>
+            <br>
+            <img
+                alt="Imagem conceitual do projeto"
+                class="h-500 w-500 object-cover transition-transform duration-300 group-hover:scale-105"
+                src="continuidade.png"
+              />
+          </section>
+
+<section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+           Hora da química
+            </h2>
+            <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              Rabisquei algumas folhas procurando encaixar os princípios de Gestalt e algumas estratégias para reduzir a carga cognitiva, e não é tão complexo assim, pois a ideia é realmente ser simples e claro, algumas estratégias foram:<br>
+             <mark>- Minimizar a tinta de dados (Data-Ink Ratio):</mark>  Remover elementos não essenciais que não representam dados (bordas excessivas, sombreamento pesado, etc.) para focar a atenção no que realmente importa.<br>
+             <mark>- Destaque visual estratégico:</mark> Utilizar cores de forma intencional e limitada para destacar pontos de dados importantes, anomalias ou tendências, guiando o olho do usuário para informações que eu quero.<br>
+             <mark>-Alinhamento:</mark> Alinhar números à direita para facilitar a comparação de seus valores e decimais. Alinhar os textos à esquerda para melhor legibilidade.<br>
+            <mark>- Organização lógica:</mark> Ordenar as linhas e colunas de forma lógica (alfabética, por valor, por tempo) para facilitar a localização de informações específicas e a identificação de padrões.
+            </p>
+
+            
+          </section>
+
+<section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+           Um novo componente
+            </h2>
+            <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            ><br>
+              Já entendemos que tabelas e ciência andam de mãos dadas, tivemos uma visão panorâmica da relação entre ambas, misturamos os elementos e organizamos como deve ser, e depois que se mistura elementos químicos (ou não) temos um novo componente - NOSSA TABLE! 
+            </p><br>
+<img
+                alt="Imagem conceitual do projeto"
+                class="h-500 w-500 object-cover transition-transform duration-300 group-hover:scale-105"
+                src="table02.png"
+              />
+              <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            ><br>
+               Agora sim! podemos pesquisar, excluir, paginar, e até exportar. Por experiência própria, é uma mão na roda poder manipular uma table em um sistema que exige que ela tenha muitas informações. Agora é hora de separar nossos elementos, vou explicar eles detalhadamente pra você entender o que estou dizendo: 
+            </p>
+            
+          </section>
+
+
+<section class="mb-16">
+      
+<img
+                alt="Imagem conceitual do projeto"
+                class="h-500 w-500 object-cover transition-transform duration-300 group-hover:scale-105"
+                src="table03.png"
+              />
+              <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            ><br>
+              - Aqui temos a opção de excluir algum dado da table com <mark>checkbox de multi seleção</mark>.<br>
+- Um <mark>dropdown</mark> com a lista dos temas que o usuário possivelmente ira interagir mais.<br>
+- Um <mark>input</mark> de pesquisa que é indispensável.<br>
+- Um <mark>filtro avançado</mark> caso o usuário precise filtrar algo mais especifico.<br>
+- O glorioso <mark>botão exportar</mark> caso seja necessário usar as informações da table para criar relatórios.
+            </p>
+            
+          </section>
+
+<section class="mb-16">
+      
+<img
+                alt="Imagem conceitual do projeto"
+                class="h-500 w-500 object-cover transition-transform duration-300 group-hover:scale-105"
+                src="table04.png"
+              />
+              <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            ><br>
+              No corpo da table temos as aplicações dos princípios de Gestald  que citei lá encima, olha só:<br>
+
+<mark>- Proximidade:</mark> As colunas estão organizadas com espaçamento uniforme, agrupando as informações relacionadas e facilitando a leitura horizontal.<br>
+<mark>- Semelhança:</mark> O uso correto de estilos tipográficos (como negrito para os identificadores de experimento) e cores uniformes ajuda a identificar mais rápido elementos com funções semelhantes.<br>
+<mark>- Continuidade:</mark>As linhas horizontais guiam o olhar do usuário de forma natural na tabela.<br>
+<mark>- Figura-Fundo:</mark> O contraste entre o fundo da tabela e o texto garante que as informações principais se destaque.
+            </p>
+            
+          </section>
+
+          <section class="mb-16">
+      
+<img
+                alt="Imagem conceitual do projeto"
+                class="h-500 w-500 object-cover transition-transform duration-300 group-hover:scale-105"
+                src="table05.png"
+              />
+              <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            ><br>
+              Por ultimo temos um dropdown que cogitei transforma-lo em um input, mas limitar o usuário a uma pré seleção de quantas linhas você quer que ele veja, talvez seja mais interessante para evitar bugs ou alertas desnecessários caso ele escreva um numero maior do que o máximo, por isso optei pelo dropdown. <br>
+
+E ao lado uma pagination simples, sem muito segredo, porém existem alguns detalhes que eu  alteraria para uma V2 dessa table, mas isso é caso para um case inteiro, ou quem sabe um livro?!
+            </p>
+            
+          </section>
+
+<section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+           Calma, não explodimos o laboratório
+            </h2>
+            <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+             Ufa, o laboratório ainda esta intacto, mas é importante trazer para essa conclusão que para que os dados sejam verdadeiramente úteis em uma table, não basta organizá-los, é necessário apresentá-los de maneira que o cérebro humano possa processá-los de forma eficiente. Toda essa pesquisa envolveu a psicologia da percepção. Transformar uma simples tabela em realmente uma forte ferramenta de comunicação.<br>
+
+Todo esse background que passou pela minha cabeça quando precisava de uma table que realmente fosse útil, foi expressado aqui, espero que tenha gostado! Te vejo nos próximos cases.
+            </p>
+
+            
+          </section>
+
+
+
+
+        </div>
+
+
+
+        
+      </main>
+    </div>
+
+    
+
+    <!-- MODAL (fora da estrutura principal) -->
+    <div
+      id="imageModal"
+      class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-sm"
+      onclick="closeModal()"
+    >
+      <img
+        id="modalImg"
+        class="max-w-4xl max-h-[90vh] rounded-lg shadow-lg transition-all duration-300 opacity-0 scale-95"
+        src=""
+        alt="Imagem ampliada"
+      />
+    </div>
+
+    <!-- SCRIPT -->
+    <script>
+      function openModal(src) {
+        const modal = document.getElementById("imageModal");
+        const modalImg = document.getElementById("modalImg");
+        modalImg.src = src;
+        modal.classList.remove("hidden");
+        setTimeout(() => {
+          modalImg.classList.remove("opacity-0", "scale-95");
+          modalImg.classList.add("opacity-100", "scale-100");
+        }, 50);
+      }
+
+      function closeModal() {
+        const modal = document.getElementById("imageModal");
+        const modalImg = document.getElementById("modalImg");
+        modalImg.classList.add("opacity-0", "scale-95");
+        setTimeout(() => {
+          modal.classList.add("hidden");
+        }, 200);
+      }
+    </script>
+  </body>
+</html>

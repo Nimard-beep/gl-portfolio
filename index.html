@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gabriel Lima | Portfólio</title>
+  <link rel="icon" type="image/png" href="GL2.png" />
+
+
+  <!-- Fontes modernas e legíveis -->
+  <link href="https://fonts.googleapis.com/css2?family=Lexend+Mega:wght@600&family=Lexend+Deca:wght@400&display=swap" rel="stylesheet">
+
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Lexend Deca', sans-serif;
+      color: #fff;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      background-size: 400% 400%;
+      animation: gradientAnimation 15s ease infinite;
+      overflow: hidden;
+    }
+
+    /* Animação do fundo */
+    @keyframes gradientAnimation {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container {
+      text-align: center;
+      max-width: 800px;
+      padding: 20px;
+    }
+
+    h1 {
+      font-family: 'Lexend Mega', sans-serif;
+      font-size: 3rem;
+      color: #00f5ff;
+      text-shadow: 0 0 10px #00f5ff, 0 0 20px #00f5ff, 0 0 40px #00f5ff;
+      margin-bottom: 15px;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      color: #fff;
+      margin-bottom: 25px;
+      opacity: 0.9;
+    }
+
+    p {
+      font-size: 1.1rem;
+      color: #ccc;
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+
+
+ 
+   /* botão padrão (azul) */
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  color: #00f5ff;
+  border: 2px solid #00f5ff;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  text-shadow: 0 0 5px #00f5ff;
+  box-shadow: 0 0 10px #00f5ff, inset 0 0 10px #00f5ff;
+  margin-right: 5px;
+}
+
+.btn:hover {
+  background: #00f5ff;
+  color:white;
+  box-shadow: 0 0 20px #00f5ff, inset 0 0 20px #00f5ff;
+}
+
+/* botão rosa (para "Ver Projetos") */
+.btn-pink {
+  color: #CF1AC2;
+  border: 2px solid #CF1AC2;
+  text-shadow: 0 0 5px #CF1AC2;
+  box-shadow: 0 0 10px #CF1AC2, inset 0 0 10px #CF1AC2;
+  
+}
+
+.btn-pink:hover {
+  background: #CF1AC2;
+  color:white;
+  box-shadow: 0 0 20px #CF1AC2, inset 0 0 20px #CF1AC2;
+}
+
+
+    /* Linhas neon no fundo */
+    .neon-line {
+      position: absolute;
+      width: 2px;
+      height: 100%;
+      background: rgba(0, 245, 255, 0.2);
+      top: 0;
+      animation: move 6s linear infinite;
+    }
+
+    .neon-line:nth-child(1) { left: 20%; animation-delay: 0s; }
+    .neon-line:nth-child(2) { left: 50%; animation-delay: 2s; }
+    .neon-line:nth-child(3) { left: 80%; animation-delay: 4s; }
+
+    @keyframes move {
+      0% { transform: translateY(-100%); }
+      100% { transform: translateY(100%); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Linhas futuristas -->
+  <div class="neon-line"></div>
+  <div class="neon-line"></div>
+  <div class="neon-line"></div>
+
+  <div class="container">
+    <h1>Gabriel Lima</h1>
+    <h2>UX/UI Designer & Product Designer</h2>
+    <p>Penso no futuro, vivo fora da caixa e transformo ideias em experiências digitais.</p>
+
+   <div class="buttons">
+  <a href="sobre.html" class="btn">Sobre Mim</a>
+  <a href="projetos.html" class="btn btn-pink">Projetos</a>
+  
+</div>
+
+
+</body>
+</html>

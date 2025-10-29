@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect" />
+    <link
+      as="style"
+      href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Space+Grotesk%3Awght%40400%3B500%3B700"
+      onload="this.rel='stylesheet'"
+      rel="stylesheet"
+    />
+    <title>Meu Melhor Projeto - Gabriel Lima</title>
+    <link rel="icon" type="image/png" href="GL2.png" />
+    <link href="data:image/x-icon;base64," rel="icon" type="image/x-icon" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <style type="text/tailwindcss">
+      :root {
+        --primary-color: #cf1ac2;
+        --secondary-color: #0599e2;
+        --background-color: #120e1a;
+        --card-background-color: #1a1423;
+        --border-color: #2c213a;
+        --text-primary: #ffffff;
+        --text-secondary: #a09cb0;
+      }
+
+      body {
+        font-family: "Space Grotesk", "Noto Sans", sans-serif;
+        background-color: var(--background-color);
+        color: var(--text-primary);
+      }
+
+      .glow-effect {
+        box-shadow: 0 0 5px var(--secondary-color),
+          0 0 10px var(--secondary-color), 0 0 15px var(--primary-color);
+      }
+    </style>
+  </head>
+
+
+  <body class="bg-[var(--background-color)]">
+    <div class="relative flex size-full min-h-screen flex-col overflow-x-hidden">
+      <header
+        class="sticky top-0 z-50 flex items-center justify-center whitespace-nowrap border-b border-solid border-[var(--border-color)] bg-[var(--background-color)]/80 px-4 py-4 backdrop-blur-md sm:px-10"
+      >
+        <nav class="hidden items-center gap-9 md:flex">
+          <a
+            class="text-base font-medium leading-normal text-[var(--text-secondary)] transition-colors hover:text-white"
+            href="index.html"
+            >Home</a
+          >
+          <a
+            class="text-base font-medium leading-normal text-[var(--text-secondary)] transition-colors hover:text-white"
+            href="sobre.html"
+            >Sobre Mim</a
+          >
+          <a
+            class="relative text-base font-medium leading-normal text-white"
+            href="projetos.html"
+          >
+            Voltar para projetos
+            <span
+              class="absolute -bottom-2 left-0 h-0.5 w-full bg-[var(--primary-color)] glow-effect"
+            ></span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-2 md:hidden">
+          <button>
+            <svg
+              class="h-6 w-6 text-white"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M4 6h16M4 12h16m-7 6h7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              ></path>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1">
+        <div
+          class="relative h-[60vh] w-full bg-cover bg-center"
+          style='background-image: url("capapesquisa1.jpg");'
+        >
+          <div
+            class="relative z-10 flex h-full flex-col items-center justify-center text-center text-white"
+          ></div>
+        </div>
+
+        <div class="mx-auto max-w-7xl px-4 py-16 sm:px-10 md:px-20">
+          <!-- Introdução -->
+          <section class="mb-16">
+            <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              Agora que você esta aqui, pense um pouco comigo… <br>
+
+Imagine que você acaba de abrir uma landing page com uma página que promete "transformar sua vida em 5 minutos". Você pensa: "Por que não?". Mas, quando você bate o olho na página, se depara com:<br>
+
+1. Botões escondidos. <br>
+2. textos confusos. <br>
+3. Um design que parece ter sido feito por um fã de quebra-cabeças. <br>
+
+Você sai sem nem olhar para trás.
+
+ O problema é que você não esta sozinho.
+            </p>
+          </section>
+
+          <!-- Qual é o problema?  -->
+          <section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+             Qual é o problema? 
+            </h2>
+            <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              Essa introdução foi pra trazer você até o problema da baixa conversão em landing pages. Como um belo UX, meu trabalho é resolver problemas, mas antes preciso que você se concentre neles comigo, a grande questão aqui é que muitas empresas enfrentam o desafio de baixas taxas de conversão nessas páginas. De acordo com um estudo da RD Station, a taxa média de conversão de landing pages é de 19,9%, sendo que apenas 1 em cada 10 páginas supera a marca de 50% de conversão. 
+            </p>
+          </section>
+
+          <section class="mb-16">
+            <div
+              class="group w-full overflow-hidden rounded-xl border border-[var(--border-color)] transition-all duration-300 hover:shadow-2xl hover:shadow-[var(--secondary-color)]/20"
+            >
+              <img
+                alt="Imagem conceitual do projeto"
+                class="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                src="noticia01.png"
+              />
+            </div>
+          </section>
+
+          
+          <section class="mb-16">
+            <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              Além disso, o mesmo estudo revelou que uma landing page bem estruturada pode gerar até quatro vezes mais conversões do que uma página comum de um site. Isso destaca a importância de otimizar essas páginas para melhorar os resultados.
+            </p>
+            <section class="mb-16"></section>
+
+<!-- "Não me faça pensar" X Landing Pages  -->
+          <section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+             "Não me faça pensar" X Landing Pages? 
+            </h2>
+            <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              Tudo bem, já entendemos o problema, certo? mas qual a relação de tudo isso com o problema em pensar demais? Steve Krug, em seu livro "Não Me Faça Pensar", enfatiza a importância da usabilidade e da simplicidade no design de interfaces. E é ai que começa a nascer nossa solução, os usuários não querem gastar tempo decifrando como navegar ou interagir com uma página, eles desejam uma experiência intuitiva e direta.
+            </p>
+          </section>
+
+          <!-- Então vamos praticar nossa solução, este fragmento de uma landing page te faz “pensar demais” ?   -->
+          <section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+             Então vamos praticar nossa solução, este fragmento de uma landing page te faz “pensar demais” ? 
+            </h2>
+
+          </section>
+
+          <section class="mb-16">
+            <div
+              class="group w-full overflow-hidden rounded-xl border border-[var(--border-color)] transition-all duration-300 hover:shadow-2xl hover:shadow-[var(--secondary-color)]/20"
+            >
+              <img
+                alt="Imagem conceitual do projeto"
+                class="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                src="landing1.png"
+              />
+            </div>
+            <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            ><br>
+              Imagino que sua resposta tenha sido a mesma que a minha, não conseguimos identificar nem do que se trata o produto ou serviço. Agora vamos analisar os erros dessa página: 
+            </p>
+          </section>
+
+          <section class="mb-16">
+            
+            <img
+                alt="Imagem conceitual do projeto"
+                class="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                src="landing2.png"
+              />
+              <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            ><br>
+            
+            <section class="mb-16">
+               <h2 class="mb-4 text-3xl font-normal text-white md:text-3xl">
+            1. Header confuso
+            </h2>
+             <p>
+                - Muitos botões chamativos competindo por atenção ("Cadastre-se", "Saiba Mais", "Compre Agora").<br>
+- Os outros botões parecem apenas texto sem ação.<br>
+- CTA no header, e escondido.
+              </p>
+            </section>
+
+            <section class="mb-16">
+            
+            <img
+                alt="Imagem conceitual do projeto"
+                class="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                src="landing3.png"
+              />
+              <p class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            ><br>
+            <h2 class="mb-4 text-3xl font-normal text-white md:text-3xl">
+            2. Cabeçalho confuso e poluído
+            </h2>
+              - Título vago e genérico: "Bem-vindo à Melhor Plataforma!" (sem explicar o que é). <br>
+- A imagem de fundo não traz a ideia do que é o produto ou serviço.<br>
+- Muito texto e gráficos redundantes.
+            </p>
+              
+            <section class="mb-16"></section>
+
+             <img
+                alt="Imagem conceitual do projeto"
+                class="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                src="landing4.png"
+              />
+              <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            ><br>
+              <h2 class="mb-4 text-3xl font-normal text-white md:text-3xl">
+          3. Formulário longo e repetitivo
+            </h2>
+             -Muitos inputs irrelevantes e sensíveis, desmotivando o usuário a completar.
+            </p>
+            </p>
+              
+            <section class="mb-16"></section>
+
+
+<section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+             E agora?
+            </h2>
+            <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              Isso é só um fragmento dos erros que podem ser cometidos na construção de uma landing page, mas é claro que vamos corrigi-los. 
+            </p>
+          </section>
+
+          <section class="mb-16">
+            <h2 class="mb-4 text-3xl font-normal text-white md:text-3xl">
+             Este é o fragmento desta landing page utilizando boas práticas e os métodos que Steve Krug traz em seu livro: 
+            </h2>
+            <img
+                alt="Imagem conceitual do projeto"
+                class="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                src="landing5.png"
+              />
+          </section>
+
+          <section class="mb-16">
+            <h2 class="mb-4 text-3xl font-normal text-white md:text-3xl">
+            Agora podemos guiar nosso usuário exatamente para onde queremos que ele vá: 
+            </h2>
+            <img
+                alt="Imagem conceitual do projeto"
+                class="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                src="landing6.png"
+              />
+          </section>
+
+      <section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+             Conclusão - simplicidade, clareza e testes são a chave para a conversão
+            </h2>
+            <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              Trouxe este exemplo simples para ficar bem claro que as mudanças alteram a taxa de conversão, porém precisamos evitar o máximo de viés possível, então o próximo passo neste estudo são os testes, principalmente um teste A/B para confirmar que a mudança funcionaria, pois nem sempre as landing pages são claramente ruins em termos de design. 
+            </p>
+          </section>
+
+<section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+             Considerações finais
+            </h2>
+            <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+            Estou feliz em conseguir concluir esse estudo, e é claro que faremos testes de usabilidade, mas em exemplos mais complexos, então acompanhe minhas soluções/pesquisas nos próximos cases.
+
+Obrigado por chegar até aqui, e não esqueça:<br>
+
+ <mark><i>“Quanto mais pensamos, mais confusos ficamos” - Johann Gottlieb Fichte</i></mark>
+
+            </p>
+          </section>
+
+
+
+
+
+        </div>
+
+
+
+        
+      </main>
+    </div>
+
+    
+
+    <!-- MODAL (fora da estrutura principal) -->
+    <div
+      id="imageModal"
+      class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-sm"
+      onclick="closeModal()"
+    >
+      <img
+        id="modalImg"
+        class="max-w-4xl max-h-[90vh] rounded-lg shadow-lg transition-all duration-300 opacity-0 scale-95"
+        src=""
+        alt="Imagem ampliada"
+      />
+    </div>
+
+    <!-- SCRIPT -->
+    <script>
+      function openModal(src) {
+        const modal = document.getElementById("imageModal");
+        const modalImg = document.getElementById("modalImg");
+        modalImg.src = src;
+        modal.classList.remove("hidden");
+        setTimeout(() => {
+          modalImg.classList.remove("opacity-0", "scale-95");
+          modalImg.classList.add("opacity-100", "scale-100");
+        }, 50);
+      }
+
+      function closeModal() {
+        const modal = document.getElementById("imageModal");
+        const modalImg = document.getElementById("modalImg");
+        modalImg.classList.add("opacity-0", "scale-95");
+        setTimeout(() => {
+          modal.classList.add("hidden");
+        }, 200);
+      }
+    </script>
+  </body>
+</html>

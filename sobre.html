@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sobre Mim - Gabriel Lima</title>
+<link rel="icon" type="image/png" href="GL2.png" />
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --brand-primary: #0599e2;
+        --brand-secondary: #0599e2;
+        --background-dark: #120c14;
+        --surface-dark: #1a111c;
+        --text-primary: #ffffff;
+        --text-secondary: #a3a3a3;
+        --border-color: #402546;
+      }
+      body {
+        font-family: "Space Grotesk", sans-serif;
+        background-color: var(--background-dark);
+        color: var(--text-primary);
+      }
+      .nav-link {
+        @apply text-[var(--text-primary)] relative after:content-[''] after:absolute after:w-0 after:h-[2px] after:bg-[var(--brand-primary)] after:bottom-[-4px] after:left-1/2 after:-translate-x-1/2 after:transition-all after:duration-300;
+      }
+      .nav-link:hover::after,
+      .nav-link.active::after {
+        @apply w-full;
+      }
+      .glow-effect {
+        box-shadow: 0 0 10px var(--brand-primary), 0 0 20px var(--brand-secondary), 0 0 5px var(--brand-primary) inset;
+      }
+    </style>
+</head>
+<body class="bg-[var(--background-dark)]">
+<div class="relative flex min-h-screen flex-col overflow-x-hidden">
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-[var(--border-color)] bg-[var(--background-dark)]/80 px-10 py-4 backdrop-blur-sm">
+<div class="flex items-center gap-4">
+<div class="size-8 text-[var(--brand-primary)]">
+</div>
+</div>
+<nav class="flex flex-1 justify-center">
+  <div class="flex items-center gap-8">
+    <a class="nav-link text-base font-medium" href="index.html">Home</a>
+    <a class="nav-link active text-base font-medium" href="sobre.html">Sobre Mim</a>
+    <a class="nav-link text-base font-medium" href="projetos.html">Projetos</a>
+  </div>
+</nav>
+
+</header>
+<main class="flex-1 px-10 py-12 md:px-20 lg:px-40">
+<div class="mx-auto max-w-4xl">
+<section class="mb-16" id="sobre-mim">
+<h2 class="mb-6 bg-gradient-to-r from-[var(--brand-primary)] to-[var(--brand-secondary)] bg-clip-text text-4xl font-bold text-transparent md:text-5xl">Sobre Mim</h2>
+<p class="text-lg leading-relaxed text-[var(--text-secondary)]">Sou um designer apaixonado por resolver problemas. Com uma sólida base em Figma, metodologias ágeis e pesquisa, minha 
+  jornada profissional é marcada por projetos pessoais e startups, sempre com o objetivo de entregar resultados de alta qualidade.</p>
+</section>
+<section class="mb-16" id="experiencia">
+<h3 class="mb-8 text-3xl font-bold text-white">Experiência Profissional</h3>
+<div class="relative border-l-2 border-[var(--border-color)] pl-8">
+<div class="absolute -left-[11px] top-1 h-5 w-5 rounded-full bg-[var(--brand-primary)] glow-effect"></div>
+<div class="mb-12">
+<h4 class="text-xl font-semibold text-white">UX/UI Designer Júnior</h4>
+<p class="mb-1 font-medium text-[var(--brand-primary)]">Agência TiC | 2025 </p>
+<p class="text-[var(--text-secondary)]">Atuei no ciclo de vida completo de alguns 
+  produtos, liderando a pesquisa e o design. 
+  Fui o ponto chave do design em projetos críticos, garantindo a união entre 
+  as metas de negócio e as necessidades do usuário final.</p>
+</div>
+<div class="absolute -left-[11px] top-[148px] h-5 w-5 rounded-full bg-[var(--brand-primary)] glow-effect"></div>
+<div class="mb-12">
+<h4 class="text-xl font-semibold text-white">Estágio em UX/UI Design</h4>
+<p class="mb-1 font-medium text-[var(--brand-primary)]">Agência TiC | 2024</p>
+<p class="text-[var(--text-secondary)]">Obtive um domínio avançado do Figma, otimizando 
+  a eficiência das entregas. Minha principal evolução ocorreu na 
+  aplicação prática de metodologias ágeis.</p>
+</div>
+<div class="absolute -left-[11px] top-[296px] h-5 w-5 rounded-full bg-[var(--brand-primary)] glow-effect"></div>
+<div class="mb-12">
+<h4 class="text-xl font-semibold text-white">Designer Gráfico Pleno</h4>
+<p class="mb-1 font-medium text-[var(--brand-primary)]">CEDUS | 2023</p>
+<p class="text-[var(--text-secondary)]">Desenvolvi e executei projetos de comunicação 
+  visual de ponta a ponta. Além da produção, fui responsável
+  por gerenciar o relacionamento com 
+  stakeholders e fornecedores.</p>
+</div>
+<div class="absolute -left-[11px] top-[444px] h-5 w-5 rounded-full bg-[var(--brand-primary)] glow-effect"></div>
+<div>
+<h4 class="text-xl font-semibold text-white">Designer Gráfico Júnior</h4>
+<p class="mb-1 font-medium text-[var(--brand-primary)]">CEDUS | 2022</p>
+<p class="text-[var(--text-secondary)]">
+  Início da carreira em Design, onde adquiri uma base sólida em design gráfico e no Adobe Creative Cloud (Photoshop, Illustrator). Esta experiência também foi crucial para expandir meu networking profissional.
+</p>
+</div>
+</div>
+</section>
+<section class="mb-16" id="cursos">
+<h3 class="mb-8 text-3xl font-bold text-white">Cursos e Graduações</h3>
+<div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+<div class="rounded-lg border border-[var(--border-color)] bg-[var(--surface-dark)] p-6 transition-all hover:border-[var(--brand-primary)]">
+<h4 class="mb-2 text-lg font-semibold text-white">UX Unicórnio 🦄</h4>
+<p class="text-[var(--text-secondary)]">Certification User Experience Design (UX) | 2025</p>
+</div>
+<div class="rounded-lg border border-[var(--border-color)] bg-[var(--surface-dark)] p-6 transition-all hover:border-[var(--brand-primary)]">
+<h4 class="mb-2 text-lg font-semibold text-white">Web Design Responsivo ⭐</h4>
+<p class="text-[var(--text-secondary)]">Origamid | 2025 </p>
+</div>
+<div class="rounded-lg border border-[var(--border-color)] bg-[var(--surface-dark)] p-6 transition-all hover:border-[var(--brand-secondary)]">
+<h4 class="mb-2 text-lg font-semibold text-white">Jornada UX ⭐ </h4>
+<p class="text-[var(--text-secondary)]">EBAC - Escola Britânica | 2025</p>
+</div>
+<div class="rounded-lg border border-[var(--border-color)] bg-[var(--surface-dark)] p-6 transition-all hover:border-[var(--brand-secondary)]">
+<h4 class="mb-2 text-lg font-semibold text-white">Google UX Professional Certificate ⭐</h4>
+<p class="text-[var(--text-secondary)]">Coursera | Em andamento...</p>
+</div>
+<div class="rounded-lg border border-[var(--border-color)] bg-[var(--surface-dark)] p-6 transition-all hover:border-[var(--brand-secondary)] md:col-span-2">
+<h4 class="mb-2 text-lg font-semibold text-white">Faculdade de Design Gráfico 🎓</h4>
+<p class="text-[var(--text-secondary)]">Uninter | Concluído em 2025</p>
+</div>
+</div>
+</section>
+<section class="mb-16" id="habilidades">
+<h3 class="mb-8 text-3xl font-bold text-white">Habilidades</h3>
+<div class="flex flex-wrap gap-4">
+<span class="rounded-md border border-[var(--brand-secondary)] bg-[var(--surface-dark)] px-4 py-2 text-sm font-medium text-[var(--text-primary)] transition-all hover:bg-[var(--brand-secondary)] hover:text-black">User research</span>
+<span class="rounded-md border border-[var(--brand-secondary)] bg-[var(--surface-dark)] px-4 py-2 text-sm font-medium text-[var(--text-primary)] transition-all hover:bg-[var(--brand-secondary)] hover:text-black">IA</span>
+<span class="rounded-md border border-[var(--brand-secondary)] bg-[var(--surface-dark)] px-4 py-2 text-sm font-medium text-[var(--text-primary)] transition-all hover:bg-[var(--brand-secondary)] hover:text-black">Análise de dados e testes</span>
+<span class="rounded-md border border-[var(--brand-primary)] bg-[var(--surface-dark)] px-4 py-2 text-sm font-medium text-[var(--text-primary)] transition-all hover:bg-[var(--brand-primary)] hover:text-black">Design system</span>
+<span class="rounded-md border border-[var(--brand-primary)] bg-[var(--surface-dark)] px-4 py-2 text-sm font-medium text-[var(--text-primary)] transition-all hover:bg-[var(--brand-primary)] hover:text-black">Wireframing e prototipagem</span>
+<span class="rounded-md border border-[var(--brand-secondary)] bg-[var(--surface-dark)] px-4 py-2 text-sm font-medium text-[var(--text-primary)] transition-all hover:bg-[var(--brand-secondary)] hover:text-black">Acessibilidade (WCAG)</span>
+<span class="rounded-md border border-[var(--brand-secondary)] bg-[var(--surface-dark)] px-4 py-2 text-sm font-medium text-[var(--text-primary)] transition-all hover:bg-[var(--brand-secondary)] hover:text-black">Arquitetura da informação</span>
+<span class="rounded-md border border-[var(--brand-primary)] bg-[var(--surface-dark)] px-4 py-2 text-sm font-medium text-[var(--text-primary)] transition-all hover:bg-[var(--brand-primary)] hover:text-black">Análise de dados (UX Metrics)</span>
+<span class="rounded-md border border-[var(--brand-primary)] bg-[var(--surface-dark)] px-4 py-2 text-sm font-medium text-[var(--text-primary)] transition-all hover:bg-[var(--brand-primary)] hover:text-black">Pensamento estratégico</span>
+<span class="rounded-md border border-[var(--brand-primary)] bg-[var(--surface-dark)] px-4 py-2 text-sm font-medium text-[var(--text-primary)] transition-all hover:bg-[var(--brand-primary)] hover:text-black">Comunicação com stakeholders</span>
+</div>
+</section>
+<section id="buscando-agora">
+<h3 class="mb-6 bg-gradient-to-r from-[var(--brand-secondary)] to-[var(--brand-primary)] bg-clip-text text-3xl font-bold text-transparent">O que estou buscando agora?</h3>
+<p class="text-lg leading-relaxed text-[var(--text-secondary)]">⭐Rumo ao pleno⭐<br> Busco consolidar 
+  minha experiência como UX/UI Designer. Atualmente, desejo fazer parte de uma equipe com foco em resultados.
+
+Meu objetivo principal é aprimorar minhas hard e soft skills na resolução de problemas complexos. Em longo prazo, almejo posições de liderança (como Scrum Master ou outras funções de gestão de times e projetos).</p>
+</section>
+</div>
+</main>
+</div>
+<div class="flex justify-center mt-10 mb-20">
+  <a href="projetos.html"
+     class="px-7 py-3 rounded-full text-[#CF1AC2] text-lg font-bold border-2 border-[#CF1AC2]
+            transition-all duration-300 ease-out
+            shadow-[0_0_10px_#CF1AC2,0_0_20px_#CF1AC2]
+            hover:shadow-[0_0_20px_#CF1AC2,0_0_40px_#CF1AC2]
+            hover:bg-[#CF1AC2]/10 hover:scale-105 hover:-translate-y-0.5
+            active:scale-95
+            focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#CF1AC2]/60
+            animate-[pulseNeon_2s_ease-in-out_infinite]">
+    Ver Projetos
+  </a>
+</div>
+
+
+
+<style>
+@keyframes pulseNeon{
+  0%,100%{ box-shadow:0 0 10px #CF1AC2,0 0 20px #CF1AC2; }
+  50%    { box-shadow:0 0 20px #CF1AC2,0 0 40px #CF1AC2; }
+}
+</style>
+
+
+
+
+</body></html>

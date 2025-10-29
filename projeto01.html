@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect" />
+    <link
+      as="style"
+      href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Space+Grotesk%3Awght%40400%3B500%3B700"
+      onload="this.rel='stylesheet'"
+      rel="stylesheet"
+    />
+    <title>Meu Melhor Projeto - Gabriel Lima</title>
+    <link rel="icon" type="image/png" href="GL2.png" />
+    <link href="data:image/x-icon;base64," rel="icon" type="image/x-icon" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <style type="text/tailwindcss">
+      :root {
+        --primary-color: #cf1ac2;
+        --secondary-color: #0599e2;
+        --background-color: #120e1a;
+        --card-background-color: #1a1423;
+        --border-color: #2c213a;
+        --text-primary: #ffffff;
+        --text-secondary: #a09cb0;
+      }
+
+      body {
+        font-family: "Space Grotesk", "Noto Sans", sans-serif;
+        background-color: var(--background-color);
+        color: var(--text-primary);
+      }
+
+      .glow-effect {
+        box-shadow: 0 0 5px var(--secondary-color),
+          0 0 10px var(--secondary-color), 0 0 15px var(--primary-color);
+      }
+    </style>
+  </head>
+
+
+  <body class="bg-[var(--background-color)]">
+    <div class="relative flex size-full min-h-screen flex-col overflow-x-hidden">
+      <header
+        class="sticky top-0 z-50 flex items-center justify-center whitespace-nowrap border-b border-solid border-[var(--border-color)] bg-[var(--background-color)]/80 px-4 py-4 backdrop-blur-md sm:px-10"
+      >
+        <nav class="hidden items-center gap-9 md:flex">
+          <a
+            class="text-base font-medium leading-normal text-[var(--text-secondary)] transition-colors hover:text-white"
+            href="index.html"
+            >Home</a
+          >
+          <a
+            class="text-base font-medium leading-normal text-[var(--text-secondary)] transition-colors hover:text-white"
+            href="sobre.html"
+            >Sobre Mim</a
+          >
+          <a
+            class="relative text-base font-medium leading-normal text-white"
+            href="projetos.html"
+          >
+            Voltar para projetos
+            <span
+              class="absolute -bottom-2 left-0 h-0.5 w-full bg-[var(--primary-color)] glow-effect"
+            ></span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-2 md:hidden">
+          <button>
+            <svg
+              class="h-6 w-6 text-white"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M4 6h16M4 12h16m-7 6h7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              ></path>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1">
+        <div
+          class="relative h-[60vh] w-full bg-cover bg-center"
+          style='background-image: url("serenecapa.png");'
+        >
+          <div
+            class="relative z-10 flex h-full flex-col items-center justify-center text-center text-white"
+          ></div>
+        </div>
+
+        <div class="mx-auto max-w-7xl px-4 py-16 sm:px-10 md:px-20">
+          <!-- Introdução - Inspire e respire -->
+          <section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+             Introdução - Inspire e expire
+            </h2>
+            <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              Seja bem-vindo(a) a mais um case, e este é bem especial, pois se remete a pessoas ao meu redor, a mim mesmo, e uma geração inteira. As vezes nem percebemos a 
+              profundidade do mal que nos causa pensar incessantemente no futuro, e inserido neste mundo de produtos digitais nossa percepção de problemas é aguçada, e ando notando que os 
+              apps com esse intuito geralmente querem te vender algum plano ou métodos sem embasamento cientifico, então resolvi realizar pesquisas e um produto para trazer dados reais e soluções 
+              cientificamente comprovadas. Então inspire, expire e vamos lá. 
+            </p>
+          </section>
+
+          <!-- Foco no problema  -->
+          <section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+             Foco no problema 
+            </h2>
+            <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              Existem muitos tipos de ansiedade, e é crucial separarmos em dois grupos, a ansiedade cotidiana e as crises, grande parte dos apps tratam a ansiedade como um transtorno generalizado, e isso é um problema. <br>
+
+Ansiedade cotidiana: Geralmente leve e moderada, aquela tensão "normal" que todo mundo sente, preocupação com trabalho, finanças, relacionamentos ou até situações simples como falar em público.<br>
+
+Crise de ansiedade: Geralmente ataques de pânico e angústia aguda, uma explosão intensa de medo físico e emocional, como se algo horrível estivesse prestes a acontecer mesmo sem perigo real.
+            </p>
+          </section>
+
+          <!-- Desk research - Coleta de dados -->
+          <section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+               Desk research - Coleta de dados
+            </h2>
+            <p
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              Antes de trazer dados estatísticos gostaria de trazer uma visão mais humanizada sobre a ansiedade, são relatos de pessoas reais no Reddit:
+            </p>
+            <section class="mb-16"></section>
+
+            <div class="grid grid-cols-2 gap-4 md:grid-cols-4">
+              <div
+                class="group aspect-square w-full overflow-hidden rounded-lg border border-[var(--border-color)] transition-all duration-300 hover:border-[var(--primary-color)] hover:shadow-lg hover:shadow-[var(--primary-color)]/20 cursor-pointer"
+                onclick="openModal('reddit1.jpeg')"
+              >
+                <img
+                  alt="Screenshot 1 da interface do aplicativo"
+                  class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  src="reddit1.jpeg"
+                />
+              </div>
+
+              <div
+                class="group aspect-square w-full overflow-hidden rounded-lg border border-[var(--border-color)] transition-all duration-300 hover:border-[var(--secondary-color)] hover:shadow-lg hover:shadow-[var(--secondary-color)]/20 cursor-pointer"
+                onclick="openModal('reddit2.jpeg')"
+              >
+                <img
+                  alt="Screenshot 2 da interface do aplicativo"
+                  class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  src="reddit2.jpeg"
+                />
+              </div>
+
+              <div
+                class="group aspect-square w-full overflow-hidden rounded-lg border border-[var(--border-color)] transition-all duration-300 hover:border-[var(--primary-color)] hover:shadow-lg hover:shadow-[var(--primary-color)]/20 cursor-pointer"
+                onclick="openModal('reddit3.jpeg')"
+              >
+                <img
+                  alt="Screenshot 3 da interface do aplicativo"
+                  class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  src="reddit3.jpeg"
+                />
+              </div>
+
+              <div
+                class="group aspect-square w-full overflow-hidden rounded-lg border border-[var(--border-color)] transition-all duration-300 hover:border-[var(--secondary-color)] hover:shadow-lg hover:shadow-[var(--secondary-color)]/20 cursor-pointer"
+                onclick="openModal('reddit4.png')"
+              >
+                <img
+                  alt="Screenshot 4 da interface do aplicativo"
+                  class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  src="reddit4.png"
+                />
+              </div>
+            </div>
+            <section class="mb-16"></section>
+            <p
+            
+              class="text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              São relatos sérios e sensíveis, por isso é tão relevante se atentar a esse problema. 
+
+Sobre os dados estatísticos, 85% dos usuários abandonam apps de saúde mental após 2 semanas (fonte: Journal of Medical Internet Research, 2023) e o motivo principal é a falta de engajamento e soluções muito genéricas (fonte: SurveyMonkey, 2024).
+                   <br>
+            </p>
+            <section class="mb-16"></section>
+
+          </section>
+
+          <!-- DESAFIOS E SOLUÇÕES -->
+          <section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+              Personas
+            </h2>
+            <div
+              class="space-y-6 text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              <p>
+                Agora que já colemos dados estatísticos de pessoas reais, de apps existentes e tendências que o mercado prefere e espera, é importante criarmos personas, elas nos guiaram no decorrer da prototipação, pois se não resolvermos o problema delas, nosso produto é inútil.  
+              </p>
+              <h2 class="mb-4 text-3xl font-normal text-white md:text-3xl">
+            1. Persona com ansiedade cotidiana
+            </h2>
+             <p>
+                <mark>Nome:</mark> Ana Clara, 28 anos<br>
+
+<mark>Profissão:</mark> Designer<br>
+
+<mark>Frustração:</mark>
+
+"Sinto que preciso de apoio ao longo do dia, mas não quero terapia o tempo todo. Às vezes, só quero uma mensagem gentil ou um lembrete para respirar."<br>
+
+<mark>Necessidades:</mark>
+
+- Conversas leves e motivacionais durante o dia (ex: "Lembre-se: você está fazendo o seu melhor hoje.").<br>
+- Sons calmos em momentos de estresse (ex: chuva, lo-fi, white noise).<br>
+- Opção de conversar como um terapeuta quando ela quiser desabafar.<br>
+
+<mark>Cenário de Uso:</mark>
+
+No meio de um dia corrido, Ana recebe uma mensagem da Serene (IA):<br>
+
+"Pausa rápida? Respire fundo por 3 segundos..."<br>
+
+À noite, ela abre o chat e diz: "Estou me cobrando demais no trabalho...", e a IA responde com escuta ativa e perguntas terapêuticas, e no final recomenda utilizar o modo “zzz” para ouvir sons calmos até dormir. 
+              </p>
+              <h2 class="mb-4 text-3xl font-normal text-white md:text-3xl">
+            2. Persona com crises de ansiedade
+            </h2>
+             <p>
+                <mark>Nome:</mark> Rafael, 35 anos<br>
+
+<mark>Profissão:</mark> Gerente de Projetos<br>
+
+<mark>Frustração:</mark>
+
+- "Quando a crise vem, eu travo. Preciso de alguém que me guie passo a passo, sem eu ter que pensar muito."
+
+<mark>Necessidades:</mark>
+
+- Botão vermelho de crise.<br>
+- Comandos de voz (se ele não conseguir ler).<br>
+- IA que age como um socorrista (ex: "Vamos juntos: inspire em 4 segundos... Segure... Agora solte.").<br>
+
+<mark>Cenário de Uso:</mark>
+
+No meio de uma reunião, Rafael sente o coração acelerar. Ele vai ao banheiro rapidamente e utiliza o botão vermelho do app, e a IA inicia imediatamente:<br>
+
+1. "Vou te ajudar. Primeiro, olhe ao redor e nomeie 3 objetos que você vê."<br>
+2. "Agora, aperte seus pés no chão. Sinta o contato."<br>
+3. "Vamos respirar juntos? Siga minha voz...".
+              </p>
+              
+              
+            </div>
+          </section>
+
+          <!-- DESAFIOS E SOLUÇÕES -->
+          <section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+              Insights importantes
+            </h2>
+            <div
+              class="space-y-6 text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              <p>
+                Aqui organizei os insights que serão importantes na fase de user flow e prototipação:<br>
+
+  
+
+- Design minimalista, as cores e sons devem criar um ambiente de conforto.<br>
+- Soluções genéricas não funcionam com todos os usuários, por isso é necessário a IA para se adaptar a ele.<br>
+- A Home será de chamada de My room- fazer com que o usuário se sinta em um ambiente seguro, como seu próprio quarto evitando a ansiedade social.<br>
+- A IA deve acalmar o usuário com fluxos que desmontem o pensamento ansioso se adaptando a cada usuário.<br>
+- O app não envia notificações de push, apenas frases para acalmar o usuário.<br>
+- Modo “zzz” onde o usuário poderá escolher que tipo de som ira usar para dormir, o app funciona em segundo plano para que ele possa bloquear e dormir.<br>
+
+              </p>
+              <p>
+               <i>Serene é um abraço virtual no dia a dia e um salva-vidas nas crises.</i>
+              </p>
+            </div>
+          </section>
+
+          <!-- User Flow -->
+          <section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+              User Flow
+            </h2>
+            <div
+              class="space-y-6 text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              <p>
+                Aqui é necessário mapear o caminho que o usuário irá percorrer. Como a ideia inicial é apenas a adaptação da IA com o que o usuário está sentindo no momento, o fluxo é curto: <br>
+                O fluxo é flexível e evolutivo, então na medida em que seja necessário aprofundar, poderemos altera-lo. 
+              </p>
+            </div>
+          </section>
+
+          <!-- IMAGEM FINAL -->
+          <section class="mb-16">
+            <div
+              class="group w-full overflow-hidden rounded-xl border border-[var(--border-color)] transition-all duration-300 hover:shadow-2xl hover:shadow-[var(--secondary-color)]/20"
+            >
+              <img
+                alt="Imagem conceitual do projeto"
+                class="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                src="imgflow.png"
+              />
+            </div>
+          </section>
+
+
+    
+
+          
+
+
+<!-- Wireframe  -->
+          <section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+             Wireframe 
+            </h2>
+            <div
+              class="space-y-6 text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              <p>
+                Aqui a ideia é focar na estrutura e funcionalidade, sem se preocupar com detalhes visuais como as  cores e tipografia. Apenas a organização do conteúdo, e na hierarquia da informação.
+              </p>
+            </div>
+          </section>
+
+          <!-- IMAGEM FINAL -->
+          <section class="mb-16">
+            <div
+              class="group w-full overflow-hidden rounded-xl border border-[var(--border-color)] transition-all duration-300 hover:shadow-2xl hover:shadow-[var(--secondary-color)]/20"
+            >
+              <img
+                alt="Imagem conceitual do projeto"
+                class="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                src="wireframepapel.jpeg"
+              />
+            </div>
+          </section>
+
+<!-- Protótipo - Alta fidelidade  -->
+          <section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+             Protótipo - Alta fidelidade
+            </h2>
+            <div
+              class="space-y-6 text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              <p>
+  Dá uma conferida no protótipo animado:
+  <a 
+    href="https://www.figma.com/proto/sNtjZcMLGIlW0N2udznWJR/%F0%9F%A6%8B-Serene?node-id=72-531&p=f&t=1DP6uYsJ9hYEEWly-1&scaling=min-zoom&content-scaling=fixed&page-id=72%3A426" 
+    target="_blank" 
+    rel="noopener noreferrer"
+    style="color: #0599E2; font-weight: 600; text-decoration: underline; transition: 0.3s;"
+    onmouseover="this.style.color='#CF1AC2'; this.style.textShadow='0 0 8px #CF1AC2';"
+    onmouseout="this.style.color='#0599E2'; this.style.textShadow='none';"
+  >
+    👉 Serene
+  </a>
+</p>
+
+            </div>
+          </section>
+
+          <!-- IMAGEM FINAL -->
+          <section class="mb-16">
+            <div
+              class="group w-full overflow-hidden rounded-xl border border-[var(--border-color)] transition-all duration-300 hover:shadow-2xl hover:shadow-[var(--secondary-color)]/20"
+            >
+              <img
+                alt="Imagem conceitual do projeto"
+                class="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                src="altafidelidade.png"
+              />
+            </div>
+          </section>
+
+          <!-- Testes  -->
+          <section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+             Testes
+            </h2>
+            <div
+              class="space-y-6 text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              <p>
+                Nada funciona sem testar, analisar e alterar, então fiz um teste de usabilidade simples com pessoas do meu convívio, profissionais na área da tecnologia, etc. 
+
+A ideia foi validar se as pessoas entendem o que o app faz, e principalmente coletar insights para alinhar as expectativas futuras.
+              </p>
+              
+            </div>
+          </section>
+
+          <!-- IMAGEM FINAL -->
+          <section class="mb-16">
+            <div
+              class="group w-full overflow-hidden rounded-xl border border-[var(--border-color)] transition-all duration-300 hover:shadow-2xl hover:shadow-[var(--secondary-color)]/20"
+            >
+              <img
+                alt="Imagem conceitual do projeto"
+                class="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                src="testimg1.png"
+              />
+               <img
+                alt="Imagem conceitual do projeto"
+                class="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                src="testimg2.png"
+              />
+              <img
+                alt="Imagem conceitual do projeto"
+                class="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                src="testimg3.png"
+              />
+              <img
+                alt="Imagem conceitual do projeto"
+                class="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                src="testimg4.png"
+              />
+               <img
+                alt="Imagem conceitual do projeto"
+                class="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                src="testimg5.png"
+              />
+            </div>
+          </section>
+
+<!-- Conclusão da pesquisa   -->
+          <section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+            Conclusão da pesquisa 
+            </h2>
+            <div
+              class="space-y-6 text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              <p>
+               A pesquisa mostrou que a Serene tem uma proposta bem recebida, com visual acolhedor e fácil de usar. Valorizaram o botão "Crise" e o "Modo Zzz", destacando a utilidade dos sons relaxantes. A maioria se sente confortável com a IA, embora alguns sugiram explicações mais claras e opção de suporte humano. Temos muita oportunidades de melhoria em personalização e onboarding. 
+              </p>
+            
+            </div>
+          </section>
+
+          <!-- Próximos passos    -->
+          <section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+            Próximos passos  
+            </h2>
+            <div
+              class="space-y-6 text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              <p>
+                Com toda a certeza os próximos passos devem seguir as informações coletadas nas pesquisas segundo o feedback dos usuários, mas tecnologias avançadas integradas com a IA seriam bem interessantes também, como biofeedback integrado com o smartwatch (ex: alerta de quando batimentos acelerarem), talvez um “My room” personalizado também.
+              </p>
+            
+            </div>
+          </section>
+
+          
+
+          <!-- Próximos passos    -->
+          <section class="mb-16">
+            <h2 class="mb-4 text-3xl font-bold text-white md:text-4xl">
+           Considerações sobre o case
+            </h2>
+            <div
+              class="space-y-6 text-base font-normal leading-relaxed text-[var(--text-secondary)] md:text-lg"
+            >
+              <p>
+                Esse case foi muito importante pra mim, é um tema que me comove, e pular de cabeça nessa ideia foi muito interessante. Percebemos que não existem problemas que não possam ser resolvidos. Espero que você também tenha achado interessante e comovente de alguma forma. Ah, e não esquece de acompanhar os outros cases do portfolio, tenho certeza que vai gostar. 
+              </p>
+             
+            </div>
+          </section>
+
+
+
+
+
+      
+
+
+
+
+
+
+
+        </div>
+
+
+
+        
+      </main>
+    </div>
+
+    
+
+    <!-- MODAL (fora da estrutura principal) -->
+    <div
+      id="imageModal"
+      class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-sm"
+      onclick="closeModal()"
+    >
+      <img
+        id="modalImg"
+        class="max-w-4xl max-h-[90vh] rounded-lg shadow-lg transition-all duration-300 opacity-0 scale-95"
+        src=""
+        alt="Imagem ampliada"
+      />
+    </div>
+
+    <!-- SCRIPT -->
+    <script>
+      function openModal(src) {
+        const modal = document.getElementById("imageModal");
+        const modalImg = document.getElementById("modalImg");
+        modalImg.src = src;
+        modal.classList.remove("hidden");
+        setTimeout(() => {
+          modalImg.classList.remove("opacity-0", "scale-95");
+          modalImg.classList.add("opacity-100", "scale-100");
+        }, 50);
+      }
+
+      function closeModal() {
+        const modal = document.getElementById("imageModal");
+        const modalImg = document.getElementById("modalImg");
+        modalImg.classList.add("opacity-0", "scale-95");
+        setTimeout(() => {
+          modal.classList.add("hidden");
+        }, 200);
+      }
+    </script>
+  </body>
+</html>
